@@ -17,7 +17,8 @@
   ],
   "scripts": {
     "register": "node bin/claude-here.cjs install",
-    "unregister": "node bin/claude-here.cjs uninstall"
+    "unregister": "node bin/claude-here.cjs uninstall",
+    "test": "node --test test/hygiene.test.cjs"
   },
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
